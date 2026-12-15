@@ -8,6 +8,10 @@
     "start": "next start",
     "lint": "next lint"
   },
+    "allowScripts": {
+    "@tailwindcss/oxide@4.1.11": true,
+    "sharp@0.34.2": true
+  },
   "dependencies": {
     "@iconify/react": "^6.0.5",
     "axios": "^1.10.0",
