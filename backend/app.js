@@ -11,6 +11,7 @@ connectDB();
 const app = express();
 
 const allowedOrigins = [
+  'https://imd-task.vercel.app',
   'https://jaipur-imd.vercel.app',
   'http://localhost:3000',
   'http://127.0.0.1:3000',
